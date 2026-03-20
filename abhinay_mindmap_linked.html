@@ -3,8 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>AI Toolkit — Functional Map</title>
-
+    <title>Amura</title>
+    <link rel="icon" type="image/png" href="./amura1.png" />
     <style>
       * {
         box-sizing: border-box;
@@ -541,6 +541,11 @@
               clickedNode = node;
               applyHighlight(node);
             }
+            
+            const targetUrl = node.getAttribute("data-url");
+            if (targetUrl) {
+                window.open(targetUrl, "_blank");
+            }
           });
         });
 
@@ -591,45 +596,25 @@
                   <!-- sr 1: Agent hyper space -->
                   <div
                     class="leaf"
-                    onclick="
-                      openLink(
-                        'https://x.com/varun_mathur/status/2030735767215997087?s=46',
-                      )
-                    "
-                  >
+                    data-url="https://x.com/varun_mathur/status/2030735767215997087?s=46">
                     🫵 Agent hyper space (peer-to-peer agent network)
                   </div>
                   <!-- sr 2: Agentic AI engineering in 17 notebooks -->
                   <div
                     class="leaf"
-                    onclick="
-                      openLink(
-                        'https://x.com/whats_ai/status/2032064189141856572?s=46',
-                      )
-                    "
-                  >
+                    data-url="https://x.com/whats_ai/status/2032064189141856572?s=46">
                     🫵 Agentic AI — 17 notebooks (build agents from scratch)
                   </div>
                   <!-- sr 12: DeepFlow / DeerFlow -->
                   <div
                     class="leaf"
-                    onclick="
-                      openLink(
-                        'https://x.com/rohanpaul_ai/status/2031278409889030399?s=46',
-                      )
-                    "
-                  >
+                    data-url="https://x.com/rohanpaul_ai/status/2031278409889030399?s=46">
                     🫵 DeepFlow / DeerFlow (multi-agent task executor)
                   </div>
                   <!-- sr 20: NemoClaw -->
                   <div
                     class="leaf"
-                    onclick="
-                      openLink(
-                        'https://x.com/_maxblade/status/2031397388674388409?s=46',
-                      )
-                    "
-                  >
+                    data-url="https://x.com/_maxblade/status/2031397388674388409?s=46">
                     🫵 NemoClaw (NVIDIA enterprise agent OS)
                   </div>
                 </div>
@@ -646,34 +631,19 @@
                   <!-- sr 18: MaxClaw -->
                   <div
                     class="leaf"
-                    onclick="
-                      openLink(
-                        'https://x.com/heynavtoor/status/2031310905892536337?s=46',
-                      )
-                    "
-                  >
+                    data-url="https://x.com/heynavtoor/status/2031310905892536337?s=46">
                     🫵 MaxClaw (one-click agent deployment)
                   </div>
                   <!-- sr 4: Agentic OS -->
                   <div
                     class="leaf"
-                    onclick="
-                      openLink(
-                        'https://x.com/varun_mathur/status/2031863066971804123?s=46',
-                      )
-                    "
-                  >
+                    data-url="https://x.com/varun_mathur/status/2031863066971804123?s=46">
                     🫵 Agentic OS (AI runs your computer)
                   </div>
                   <!-- sr 32: Harness engineering -->
                   <div
                     class="leaf"
-                    onclick="
-                      openLink(
-                        'https://x.com/loujaybee/status/2032052790747418863?s=46',
-                      )
-                    "
-                  >
+                    data-url="https://x.com/loujaybee/status/2032052790747418863?s=46">
                     🫵 Harness engineering (platform infra for agents)
                   </div>
                 </div>
@@ -712,34 +682,19 @@
                   <!-- sr 29: Shodh-Memory -->
                   <div
                     class="leaf"
-                    onclick="
-                      openLink(
-                        'https://x.com/tom_doerr/status/2032137783599345792?s=46',
-                      )
-                    "
-                  >
+                    data-url="https://x.com/tom_doerr/status/2032137783599345792?s=46">
                     🫵 Shodh-Memory (human-like memory with decay)
                   </div>
                   <!-- sr 24: OpenViking -->
                   <div
                     class="leaf"
-                    onclick="
-                      openLink(
-                        'https://x.com/githubprojects/status/2032011243977118146?s=46',
-                      )
-                    "
-                  >
+                    data-url="https://x.com/githubprojects/status/2032011243977118146?s=46">
                     🫵 OpenViking (smart context routing for agents)
                   </div>
                   <!-- sr 28: RLM CLI -->
                   <div
                     class="leaf"
-                    onclick="
-                      openLink(
-                        'https://x.com/viplismism/status/2032102134913908970?s=46',
-                      )
-                    "
-                  >
+                    data-url="https://x.com/viplismism/status/2032102134913908970?s=46">
                     🫵 RLM CLI (recursive step-by-step reasoning)
                   </div>
                 </div>
@@ -756,45 +711,25 @@
                   <!-- sr 19: MetaClaw -->
                   <div
                     class="leaf"
-                    onclick="
-                      openLink(
-                        'https://x.com/akshay_pachaar/status/2032004412982640772?s=46',
-                      )
-                    "
-                  >
+                    data-url="https://x.com/akshay_pachaar/status/2032004412982640772?s=46">
                     🫵 MetaClaw (real model-weight learning)
                   </div>
                   <!-- sr 13: Fine-tuning 2026 -->
                   <div
                     class="leaf"
-                    onclick="
-                      openLink(
-                        'https://x.com/akshay_pachaar/status/2029212227438518406?s=46',
-                      )
-                    "
-                  >
+                    data-url="https://x.com/akshay_pachaar/status/2029212227438518406?s=46">
                     🫵 Fine-tuning 2026 (GRPO / RFT techniques)
                   </div>
                   <!-- sr 31: Karpathy Auto Research -->
                   <div
                     class="leaf"
-                    onclick="
-                      openLink(
-                        'https://youtu.be/qb90PPbAWz4?si=rGeRip-7kgx4XOlC',
-                      )
-                    "
-                  >
+                    data-url="https://youtu.be/qb90PPbAWz4?si=rGeRip-7kgx4XOlC">
                     🫵 Karpathy Auto Research (autonomous experiments)
                   </div>
                   <!-- sr 30: Synthetic data playbook -->
                   <div
                     class="leaf"
-                    onclick="
-                      openLink(
-                        'https://x.com/himanshustwts/status/2030584574410191170?s=46',
-                      )
-                    "
-                  >
+                    data-url="https://x.com/himanshustwts/status/2030584574410191170?s=46">
                     🫵 Synthetic data playbook (clean training data)
                   </div>
                 </div>
@@ -835,45 +770,25 @@
                   <!-- sr 10: gstack / Gary Tang stack -->
                   <div
                     class="leaf"
-                    onclick="
-                      openLink(
-                        'https://x.com/garrytan/status/2032014570118922347?s=46',
-                      )
-                    "
-                  >
+                    data-url="https://x.com/garrytan/status/2032014570118922347?s=46">
                     🫵 gstack / Gary Tang stack (AI team roles in Claude)
                   </div>
                   <!-- sr 11: CLAUDE.md -->
                   <div
                     class="leaf"
-                    onclick="
-                      openLink(
-                        'https://x.com/suryanshti777/status/2031983605044691454?s=46',
-                      )
-                    "
-                  >
+                    data-url="https://x.com/suryanshti777/status/2031983605044691454?s=46">
                     🫵 CLAUDE.md (persistent rule memory file)
                   </div>
                   <!-- sr 26: PUA plugin -->
                   <div
                     class="leaf"
-                    onclick="
-                      openLink(
-                        'https://x.com/abxxai/status/2032098361483124889?s=46',
-                      )
-                    "
-                  >
+                    data-url="https://x.com/abxxai/status/2032098361483124889?s=46">
                     🫵 PUA plugin (never-give-up debug tool)
                   </div>
                   <!-- sr 15: LabClaw -->
                   <div
                     class="leaf"
-                    onclick="
-                      openLink(
-                        'https://x.com/ai4s_catalyst/status/2031528955472392301?s=46',
-                      )
-                    "
-                  >
+                    data-url="https://x.com/ai4s_catalyst/status/2031528955472392301?s=46">
                     🫵 LabClaw (AI co-scientist skill layer)
                   </div>
                 </div>
@@ -892,34 +807,19 @@
                   <!-- sr 16: LightPanda -->
                   <div
                     class="leaf"
-                    onclick="
-                      openLink(
-                        'https://x.com/roundtablespace/status/2032083744031470032?s=46',
-                      )
-                    "
-                  >
+                    data-url="https://x.com/roundtablespace/status/2032083744031470032?s=46">
                     🫵 LightPanda (agent-optimised headless browser)
                   </div>
                   <!-- sr 21: OpenBrowser -->
                   <div
                     class="leaf"
-                    onclick="
-                      openLink(
-                        'https://x.com/roundtablespace/status/2032098033664737608?s=46',
-                      )
-                    "
-                  >
+                    data-url="https://x.com/roundtablespace/status/2032098033664737608?s=46">
                     🫵 OpenBrowser (plain-language web control)
                   </div>
                   <!-- sr 25: Product animation $7 -->
                   <div
                     class="leaf"
-                    onclick="
-                      openLink(
-                        'https://x.com/motion_viz/status/2028409616233873592?s=46',
-                      )
-                    "
-                  >
+                    data-url="https://x.com/motion_viz/status/2028409616233873592?s=46">
                     🫵 Product animation $7 (browser task automation)
                   </div>
                 </div>
@@ -958,34 +858,19 @@
                   <!-- sr 23: OpenRAG -->
                   <div
                     class="leaf"
-                    onclick="
-                      openLink(
-                        'https://x.com/hasantoxr/status/2031425579325731243?s=46',
-                      )
-                    "
-                  >
+                    data-url="https://x.com/hasantoxr/status/2031425579325731243?s=46">
                     🫵 OpenRAG (chat with your documents)
                   </div>
                   <!-- sr 7: NotebookLM Python API -->
                   <div
                     class="leaf"
-                    onclick="
-                      openLink(
-                        'https://x.com/socialwithaayan/status/2031343745329992096?s=46',
-                      )
-                    "
-                  >
+                    data-url="https://x.com/socialwithaayan/status/2031343745329992096?s=46">
                     🫵 NotebookLM Python API (automate research)
                   </div>
                   <!-- sr 3: Agentic note-taking -->
                   <div
                     class="leaf"
-                    onclick="
-                      openLink(
-                        'https://x.com/molt_cornelius/status/2030809840046543264?s=46',
-                      )
-                    "
-                  >
+                    data-url="https://x.com/molt_cornelius/status/2030809840046543264?s=46">
                     🫵 Agentic note-taking (research knowledge graph)
                   </div>
                 </div>
@@ -1002,34 +887,19 @@
                   <!-- sr 17: LLMfit -->
                   <div
                     class="leaf"
-                    onclick="
-                      openLink(
-                        'https://x.com/orhundev/status/2030240719663755554?s=46',
-                      )
-                    "
-                  >
+                    data-url="https://x.com/orhundev/status/2030240719663755554?s=46">
                     🫵 LLMfit (hardware-matched model picker)
                   </div>
                   <!-- sr 6: AirLLM -->
                   <div
                     class="leaf"
-                    onclick="
-                      openLink(
-                        'https://x.com/avinashsingh_20/status/2030123189775519914?s=46',
-                      )
-                    "
-                  >
+                    data-url="https://x.com/avinashsingh_20/status/2030123189775519914?s=46">
                     🫵 AirLLM (stream big models from disk)
                   </div>
                   <!-- sr 27: Qwen 3.5 uncensored -->
                   <div
                     class="leaf"
-                    onclick="
-                      openLink(
-                        'https://x.com/huggingmodels/status/2032106839887003662?s=46',
-                      )
-                    "
-                  >
+                    data-url="https://x.com/huggingmodels/status/2032106839887003662?s=46">
                     🫵 Qwen 3.5 uncensored (open unrestricted model)
                   </div>
                 </div>
@@ -1068,23 +938,13 @@
                   <!-- sr 8: Remotion video creation -->
                   <div
                     class="leaf"
-                    onclick="
-                      openLink(
-                        'https://x.com/jjenglert/status/2018363329169809919?s=46',
-                      )
-                    "
-                  >
+                    data-url="https://x.com/jjenglert/status/2018363329169809919?s=46">
                     🫵 Remotion video creation (AI video without editing)
                   </div>
                   <!-- sr 9: Claude + Nano Banana -->
                   <div
                     class="leaf"
-                    onclick="
-                      openLink(
-                        'https://x.com/mikefutia/status/2027860561351135472?s=46',
-                      )
-                    "
-                  >
+                    data-url="https://x.com/mikefutia/status/2027860561351135472?s=46">
                     🫵 Claude + Nano Banana (structured product images)
                   </div>
                 </div>
@@ -1101,19 +961,13 @@
                   <!-- sr 5: Voicebox -->
                   <div
                     class="leaf"
-                    onclick="
-                      openLink(
-                        'https://x.com/sukh_saroy/status/2030200721375957396?s=46',
-                      )
-                    "
-                  >
+                    data-url="https://x.com/sukh_saroy/status/2030200721375957396?s=46">
                     🫵 Voicebox (local voice cloning studio)
                   </div>
                   <!-- sr 14: FishAudio -->
                   <div
                     class="leaf"
-                    onclick="openLink('https://fish.audio/app/plan/')"
-                  >
+                    data-url="https://fish.audio/app/plan/">
                     🫵 FishAudio (realistic voice generation)
                   </div>
                 </div>

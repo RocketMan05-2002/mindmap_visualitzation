@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/abhinay_mindmap_linked.html"
+    }
+  ]
+}
